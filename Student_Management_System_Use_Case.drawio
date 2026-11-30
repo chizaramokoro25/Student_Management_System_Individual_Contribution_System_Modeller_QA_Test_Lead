@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="apUgs8q29PYVrvzGHAkB">
+    <mxGraphModel dx="2264" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="580" width="370" x="70" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-30" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-34" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Administrator" vertex="1">
+          <mxGeometry height="130" width="70" x="550" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-27" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="Lecturer" vertex="1">
+          <mxGeometry height="130" width="70" x="-80" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mark Absent" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Record Attendance" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-8" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="140" y="890" as="sourcePoint" />
+            <mxPoint x="300" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Mark Present" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="View Records" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="495" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Calculate Percentage" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Generate Reports" vertex="1">
+          <mxGeometry height="70" width="140" x="185" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.064;entryY=0.657;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-19" y="444.51" as="sourcePoint" />
+            <mxPoint x="184.96000000000004" y="235.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-28" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-29" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.007;entryY=0.414;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-11">
+          <mxGeometry relative="1" x="0.1783" as="geometry" />
+        </mxCell>
+        <mxCell id="IQXgVbcX7v26z7I_8SW0-32" edge="1" parent="1" source="IQXgVbcX7v26z7I_8SW0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0.1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.943;entryY=0.729;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="IQXgVbcX7v26z7I_8SW0-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

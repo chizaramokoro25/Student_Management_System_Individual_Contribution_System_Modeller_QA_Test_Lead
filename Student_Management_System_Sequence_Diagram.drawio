@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="fDn0qEn8KCgsf6vMhvpl">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-17" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=default;startArrow=none;startFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="209.5" y="150" as="sourcePoint" />
+            <mxPoint x="449.5" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-18" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Request attendance recording" vertex="1">
+          <mxGeometry relative="1" x="-0.5333" y="2" as="geometry">
+            <mxPoint x="45" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-25" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-12" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMaVUn_E3oCj4I5FZ4Hp-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-26" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Submit attendance statuses" vertex="1">
+          <mxGeometry relative="1" x="-0.5458" y="3" as="geometry">
+            <mxPoint x="56" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="300" width="20" x="200" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-19" edge="1" parent="1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=none;startFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="449.5" y="160" as="sourcePoint" />
+            <mxPoint x="699.5" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-20" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Retrieve student list" vertex="1">
+          <mxGeometry relative="1" x="0.408" y="-1" as="geometry">
+            <mxPoint x="-50" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-23" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-13" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="MMaVUn_E3oCj4I5FZ4Hp-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-24" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Display sudent list" vertex="1">
+          <mxGeometry relative="1" x="-0.1958" y="2" as="geometry">
+            <mxPoint x="-22" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-27" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-13" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="MMaVUn_E3oCj4I5FZ4Hp-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="574.5" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-28" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Save attendance recording" vertex="1">
+          <mxGeometry relative="1" x="-0.204" y="3" as="geometry">
+            <mxPoint x="21" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-31" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-13" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="MMaVUn_E3oCj4I5FZ4Hp-12">
+          <mxGeometry relative="1" x="-0.3333" as="geometry">
+            <Array as="points">
+              <mxPoint x="369.75" y="330" />
+            </Array>
+            <mxPoint x="290" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-32" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Display confirmation" vertex="1">
+          <mxGeometry relative="1" x="-0.3042" y="-4" as="geometry">
+            <mxPoint x="-36" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-13" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Attendance System" vertex="1">
+          <mxGeometry height="300" width="100" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-21" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-14" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="MMaVUn_E3oCj4I5FZ4Hp-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="574.5" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-22" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Return student list" vertex="1">
+          <mxGeometry relative="1" x="-0.168" y="-2" as="geometry">
+            <mxPoint x="-20" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-29" edge="1" parent="1" source="MMaVUn_E3oCj4I5FZ4Hp-14" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;" target="MMaVUn_E3oCj4I5FZ4Hp-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="574.5" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-30" connectable="0" parent="MMaVUn_E3oCj4I5FZ4Hp-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Confirm records saved" vertex="1">
+          <mxGeometry relative="1" x="0.444" y="-3" as="geometry">
+            <mxPoint x="52" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-14" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Student Database" vertex="1">
+          <mxGeometry height="300" width="100" x="650" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="MMaVUn_E3oCj4I5FZ4Hp-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Lecturer" vertex="1">
+          <mxGeometry height="30" width="60" x="180" y="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

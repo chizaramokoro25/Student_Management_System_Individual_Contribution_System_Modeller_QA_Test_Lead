@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="AlCJ3FJkoLve0M7R029M">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-2" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="587.5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-3" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-2" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="LN20LzzXs-EJEtAE6Q6I-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="595" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Lecturer begins recording attendance" vertex="1">
+          <mxGeometry height="40" width="285" x="460" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-5" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-4" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" x="0.5193" as="geometry">
+            <mxPoint x="602.5" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Lecturer selects a student" vertex="1">
+          <mxGeometry height="40" width="285" x="460" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-7" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-6" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="602.5" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-8" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Is the student present?" vertex="1">
+          <mxGeometry height="80" width="210" x="500" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-9" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-8" style="html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="LN20LzzXs-EJEtAE6Q6I-16" value="no">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="810" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-10" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-8" style="html=1;align=left;verticalAlign=top;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.517;entryY=0.175;entryDx=0;entryDy=0;entryPerimeter=0;" target="LN20LzzXs-EJEtAE6Q6I-13" value="yes">
+          <mxGeometry relative="1" x="-0.9949" as="geometry">
+            <mxPoint x="602.5" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Mark Student Present" vertex="1">
+          <mxGeometry height="40" width="285" x="460" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-14" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-13" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="LN20LzzXs-EJEtAE6Q6I-21" value="">
+          <mxGeometry relative="1" x="-0.1717" as="geometry">
+            <mxPoint x="603" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Mark Student as Absent" vertex="1">
+          <mxGeometry height="40" width="200" x="810" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-21" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Are there more students?" vertex="1">
+          <mxGeometry height="90" width="155" x="525" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-22" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-21" style="html=1;align=left;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="LN20LzzXs-EJEtAE6Q6I-28" value="no">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="810" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-23" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-21" style="html=1;align=left;verticalAlign=top;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;libavoidRouting=1;" target="LN20LzzXs-EJEtAE6Q6I-6" value="yes">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <Array as="points">
+              <mxPoint x="444" y="565" />
+              <mxPoint x="444" y="210" />
+            </Array>
+            <mxPoint x="230" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Continue" vertex="1">
+          <mxGeometry height="40" width="285" x="460" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-29" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-28" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="LN20LzzXs-EJEtAE6Q6I-30" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="587.4966666666666" y="770" as="sourcePoint" />
+            <mxPoint x="602.5" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-32" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LN20LzzXs-EJEtAE6Q6I-31" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="Save attendance records&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="285" x="462.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-33" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="605.34" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;fontColor=#000000;fillColor=#ffffc0;strokeColor=#ff0000;" value="System Calculates Attendance Percentages" vertex="1">
+          <mxGeometry height="40" width="285" x="462.5" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-34" edge="1" parent="1" source="LN20LzzXs-EJEtAE6Q6I-31" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="LN20LzzXs-EJEtAE6Q6I-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="605" y="950" as="sourcePoint" />
+            <mxPoint x="605.34" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LN20LzzXs-EJEtAE6Q6I-1" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="590" y="990" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
